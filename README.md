@@ -74,4 +74,8 @@ The original website is preserved in `backup/pre-redesign-2026-10-31`. Restore a
 Publishing documentation: https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
 
 
-The current portrait uses a subtle navy and teal background. The visual effects use static CSS gradients and a small SVG, with one brief entrance transition. Reduced-motion preferences disable the transition; there is no animation loop or pointer-tracking effect. The previous portrait remains in `assets/portrait.webp`.
+The portfolio uses a consistent midnight navy palette, mint accents, responsive layouts, and technical illustrations across every page. The homepage introduces selected work, four areas of technical focus, recent writing, and clear résumé and contact links.
+
+Motion is progressive: a brief hero entrance, a four-second background settling effect, section reveals, small hover transitions, and supported browser page transitions. Reduced-motion preferences disable animation and smooth scrolling. No animation runs continuously and no pointer-tracking, analytics, external font, or animation dependency is used. Content remains readable without JavaScript; filters, navigation collapse, sharing, and reading progress are progressive enhancements. The résumé prints on a light background.
+
+The current portrait is `assets/portrait-tech.webp`; the previous image remains in `assets/portrait.webp`.
