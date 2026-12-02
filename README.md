@@ -39,9 +39,9 @@ Supported Markdown: paragraphs, `##` to `####` headings, **bold**, *italic*, inl
 | `content/projects.json` | Project summaries, tools, contributions and operational notes |
 | `content/posts/*.md` | Journal articles |
 | `content/redirects.json` | Previous article URLs and their replacement pages |
-| `assets/portrait.webp` | Profile photograph |
+| `assets/portrait-tech.webp` | Current profile photograph |
 | `assets/mark.svg` and `assets/favicon.svg` | SG identity and browser icon |
-| `assets/styles.css` | Layout, colours and responsive styles |
+| `assets/styles.css` and `assets/tech-grid.svg` | Layout, restrained background effects and responsive styles |
 | `scripts/build.mjs` | Page templates and build logic |
 | `scripts/artwork.mjs` | Decorative illustrations |
 
@@ -72,3 +72,6 @@ The original website is preserved in `backup/pre-redesign-2026-10-31`. Restore a
 `site.config.json` holds the production origin. A `SITE_URL` environment variable overrides it for previews. The build emits canonical links, metadata, structured data, RSS, a sitemap, `robots.txt`, `.nojekyll` and `CNAME`.
 
 Publishing documentation: https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
+
+
+The current portrait uses a subtle navy and teal background. The visual effects use static CSS gradients and a small SVG, with one brief entrance transition. Reduced-motion preferences disable the transition; there is no animation loop or pointer-tracking effect. The previous portrait remains in `assets/portrait.webp`.

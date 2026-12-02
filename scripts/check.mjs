@@ -42,6 +42,7 @@ assert(!rendered.html.includes('<script>'),'User HTML must be escaped');
 assert(!rendered.html.includes('href="javascript:'),'Unsafe URLs must be rejected');
 assert(rendered.headings[1].id==='same-2','Repeated headings need unique anchors');
 assert(safeURL('//evil.example')==='#','Protocol-relative URLs must be rejected');
-assert(fs.statSync('dist/assets/portrait.webp').size<500000,'Portrait must be optimized for the web');
+assert(fs.statSync('dist/assets/portrait-tech.webp').size<500000,'Portrait must be optimized for the web');
 if(errors.length){console.error(errors.join('\n'));process.exit(1);}
 console.log(`PASS: ${htmlFiles.length} pages, local links and anchors, metadata, accessibility basics, exact copyright, removed editor, draft visibility and Markdown handling.`);
+
